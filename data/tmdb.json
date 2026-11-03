@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-21T22:47:05.875Z",
+  "generatedAt": "2026-11-03T16:27:30.979Z",
   "note": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "imageBase": "https://image.tmdb.org/t/p",
-  "matched": 125,
+  "matched": 126,
   "unmatchedCount": 0,
   "films": {
     "3-idiots": {
@@ -824,6 +824,43 @@
       "letterboxdTitle": "Blindspotting",
       "letterboxdYear": 2018,
       "confidence": "exact"
+    },
+    "blue-giant": {
+      "tmdbId": 887870,
+      "originalTitle": "BLUE GIANT",
+      "releaseDate": "2023-02-17",
+      "runtime": 120,
+      "overview": "High school student Dai Miyamoto has his life is turned upside down the day he discovers jazz. Picking up a saxophone and leaving his sleepy hometown for the bustling nightclubs of Tokyo, Dai will find that the life of a professional musician isn’t for the faint of heart, as he must confront what it truly means to be great.",
+      "posterPath": "/7LxbzvDvdeU7lBzB92JShURa0cM.jpg",
+      "backdropPath": "/pRfBBi7q8cvM4NiKCh9cGmQdocV.jpg",
+      "directors": [
+        "Yuzuru Tachikawa"
+      ],
+      "cast": [
+        "Yuki Yamada",
+        "Shotaro Mamiya",
+        "Amane Okayama",
+        "Yusuke Kondoh"
+      ],
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "companies": [
+        "NUT",
+        "TOHO"
+      ],
+      "tmdbUrl": "https://www.themoviedb.org/movie/887870",
+      "imdbId": "tt15737898",
+      "imdbUrl": "https://www.imdb.com/title/tt15737898/",
+      "letterboxdTitle": "Blue Giant",
+      "letterboxdYear": 2023,
+      "confidence": "exact",
+      "imdbRating": 7.8
     },
     "bonnie-and-clyde": {
       "tmdbId": 475,

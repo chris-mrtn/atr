@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-21T22:47:08+00:00",
+  "generatedAt": "2026-11-03T16:27:42+00:00",
   "note": "Dominant poster colours for the hero backdrop - see scripts/poster-colors.py.",
   "colors": {
     "/105stT9GkiENXiYqvWYKoAuHKQL.jpg": [
@@ -330,6 +330,23 @@
         53,
         88,
         87
+      ]
+    ],
+    "/7LxbzvDvdeU7lBzB92JShURa0cM.jpg": [
+      [
+        25,
+        35,
+        57
+      ],
+      [
+        88,
+        121,
+        150
+      ],
+      [
+        61,
+        166,
+        215
       ]
     ],
     "/7VSvsr87TazqEvxqTDTWMDCbjwt.jpg": [
