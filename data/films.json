@@ -4,7 +4,7 @@
     "kind": "letterboxd-list",
     "member": "chrismrtn"
   },
-  "totalFilms": 125,
+  "totalFilms": 126,
   "years": [
     {
       "year": 2020,
@@ -927,6 +927,13 @@
           "year": 2026,
           "slug": "teenage-sex-and-death-at-camp-miasma",
           "letterboxdUrl": "https://letterboxd.com/film/teenage-sex-and-death-at-camp-miasma/"
+        },
+        {
+          "position": 18,
+          "title": "Blue Giant",
+          "year": 2023,
+          "slug": "blue-giant",
+          "letterboxdUrl": "https://letterboxd.com/film/blue-giant/"
         }
       ]
     }
