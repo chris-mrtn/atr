@@ -4,7 +4,7 @@
     "kind": "letterboxd-list",
     "member": "chrismrtn"
   },
-  "totalFilms": 126,
+  "totalFilms": 127,
   "years": [
     {
       "year": 2020,
@@ -934,6 +934,13 @@
           "year": 2023,
           "slug": "blue-giant",
           "letterboxdUrl": "https://letterboxd.com/film/blue-giant/"
+        },
+        {
+          "position": 19,
+          "title": "The Secret in Their Eyes",
+          "year": 2009,
+          "slug": "the-secret-in-their-eyes",
+          "letterboxdUrl": "https://letterboxd.com/film/the-secret-in-their-eyes/"
         }
       ]
     }
