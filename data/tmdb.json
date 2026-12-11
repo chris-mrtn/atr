@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-03T16:27:30.979Z",
+  "generatedAt": "2026-12-11T21:05:35.998Z",
   "note": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "imageBase": "https://image.tmdb.org/t/p",
-  "matched": 126,
+  "matched": 127,
   "unmatchedCount": 0,
   "films": {
     "3-idiots": {
@@ -4233,6 +4233,50 @@
       "letterboxdTitle": "The Rivals of Amziah King",
       "letterboxdYear": 2025,
       "confidence": "exact"
+    },
+    "the-secret-in-their-eyes": {
+      "tmdbId": 25376,
+      "originalTitle": "El secreto de sus ojos",
+      "releaseDate": "2009-08-13",
+      "runtime": 130,
+      "overview": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.",
+      "posterPath": "/dkeAwfZzwL3WvToydE3CXiY80E0.jpg",
+      "backdropPath": "/zaANf06OtqDJr5saqp5ymEkDPsi.jpg",
+      "directors": [
+        "Juan José Campanella"
+      ],
+      "cast": [
+        "Ricardo Darín",
+        "Soledad Villamil",
+        "Pablo Rago",
+        "Javier Godino"
+      ],
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "countries": [
+        "Argentina",
+        "Spain"
+      ],
+      "companies": [
+        "Canal+ España",
+        "100 Bares",
+        "Tornasol Media",
+        "Ministerio de Cultura",
+        "INCAA",
+        "Haddock Films",
+        "TVE",
+        "Telefe"
+      ],
+      "tmdbUrl": "https://www.themoviedb.org/movie/25376",
+      "imdbId": "tt1305806",
+      "imdbUrl": "https://www.imdb.com/title/tt1305806/",
+      "letterboxdTitle": "The Secret in Their Eyes",
+      "letterboxdYear": 2009,
+      "confidence": "exact",
+      "imdbRating": 8.2
     },
     "the-sparks-brothers": {
       "tmdbId": 776485,
